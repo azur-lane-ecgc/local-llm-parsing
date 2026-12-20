@@ -46,3 +46,7 @@ utils/                   # Shared code (config loader, helpers, LLM utilities)
 ```
 
 Each domain contains its own `config.json`, `prompts/`, and `outputs/`.
+
+## License
+
+Copyright (C) 2025 Azur Lane ECGC. Licensed under the GNU Affero General Public License v3.0 or later. See [LICENSE](LICENSE).
